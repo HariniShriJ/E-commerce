@@ -1,0 +1,19 @@
+{
+  "name": "ecommerce-react",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple React e-commerce demo (frontend-only, mock data)",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.14.1",
+    "react-scripts": "5.0.1",
+    "axios": "^1.4.0"
+  }
+}
